@@ -1,0 +1,493 @@
+/* 
+primary-green: #198754;
+dark-green: #157347;
+light-green: #d1e7dd;
+light-grey: #f8f9fa; 
+box-shadow: rgba(0, 0, 0, 0.05);
+*/
+
+/* ================================================
+   GLOBAL STYLES & VARIABLES
+   ================================================ */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================================================
+   LAYOUT & STRUCTURE
+   ================================================ */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ================================================
+   NAVIGATION
+   ================================================ */
+    nav {
+        min-height: 60px;
+    }
+
+    /* Override Bootstrap bg-transparent for fixed navbar aesthetics */
+    .navbar.fixed-top.bg-transparent {
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    .navbar-logo {
+        height: 30px;
+        width: 30px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+    
+    .navbar-brand {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-link:hover, .nav a:hover, a:active {
+        font-size: 110%; 
+        color: #ffc107 !important;
+    }
+    
+    .offcanvas-header {
+        border-bottom: 1px solid rgb(255, 255, 255);
+    }
+    .offcanvas {
+        background-color: white;
+    }
+    .offcanvas-body .nav-link {
+        font-size: 1.2rem;
+        padding: 0.75rem 0;
+    }
+
+/* ================================================
+   TITLE & TEXT
+   ================================================ */
+.section-title {
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    color: #198754;
+    font-weight: 700;
+    text-align: center;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40%;
+    height: 3px;
+    background-color: #198754;
+}
+
+.goal-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.goal-subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.intro-text {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.target-text {
+    color: #333;
+}
+
+.action-title {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.action-text {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ================================================
+   BUTTONS
+   ================================================ */
+.btn-green {
+    background-color: #198754;
+    color: #ffffff;
+}
+
+.btn-green:hover {
+    background-color: #157347;
+    color: #ffffff;
+}
+
+.btn-outline-green {
+    border-color: #198754;
+    color: #198754;
+}
+
+.btn-outline-green:hover {
+    background-color: #198754;
+    color: #ffffff;
+}
+
+/* ================================================
+   CARDS & BOXES
+   ================================================ */
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.goal-box, .info-box, .stat-box, .testimonial-card, .contact-form {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.goal-header {
+    background-color: #198754;
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 5px 5px 0 0;
+}
+
+.target-item, .action-item {
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    border-left: 4px solid #198754;
+    transition: transform 0.3s ease;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #198754;
+}
+
+.target-number {
+    font-weight: bold;
+    color: #198754;
+    margin-right: 8px;
+}
+
+/* ================================================
+   HERO SECTION
+   ================================================ */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.hero-content {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.183); /* dark overlay for readability */
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Overlay for better readability */
+.hero-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+/* Make navbar visible when video is bright */
+.navbar {
+  transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.navbar-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+
+/* ================================================
+   ACTION SECTION
+   ================================================ */
+.action-section {
+    background-color: #f8f9fa;
+    padding: 40px 0;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+/* ================================================
+   TESTIMONIALS
+   ================================================ */
+.testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* ================================================
+   CONTACT SECTION
+   ================================================ */
+.contact-card {
+    border-left: 4px solid #198754;
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.comment-item {
+    transition: all 0.3s ease;
+    border-left: 3px solid #198754;
+}
+
+.comment-item:hover {
+    background-color: #f8f9fa;
+}
+
+.social-link {
+    border-radius: 10px;
+}
+
+/* ================================================
+   FOOTER
+   ================================================ */
+footer {
+    background-color: #212529;
+    color: #ffffff;
+    padding: 40px 0 20px;
+}
+
+.footer-links a {
+    color: #adb5bd;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.social-icons a:hover {
+    color: #d1e7dd;
+}
+
+/* ================================================
+   SPECIAL EFFECTS
+   ================================================ */
+.nav a:hover, a:active {
+    font-size: 150%;
+}
+
+/* ================================================
+   INSIDE OF CARDS
+   ================================================ */
+.main-photo-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.main-photo-container img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.accent-bar {
+  width: 5px;
+  height: 40px;
+  background-color: #198754;
+  border-radius: 3px;
+}
+
+.intro-paragraph {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #495057;
+}
+
+.quote-box {
+  background-color: #f8f9fa;
+  border-left: 4px solid #198754;
+  border-radius: 0 8px 8px 0;
+}
+
+.quote-text {
+  font-weight: 500;
+  color: #212529;
+}
+
+.fact-text {
+  font-style: italic;
+  color: #6c757d;
+}
+
+.fun-fact {
+  background-color: #d1e7dd;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.list-group-item {
+  transition: background-color 0.2s ease;
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa;
+}
+
+
+
+/* ================================================
+MOBILE AMBUT DEVICES
+   ================================================ */
+
+
+/* ================================================
+MOBILE & DEVICES                                                                                                                                                         <nav class="navbar navbar-expand-lg fixed-top transparent-nav" id="mainNav" style="background: transparent;">
+================================================ */
+
+@media only screen and (max-width: 600px) {
+  .item1 {grid-area: 1 / span 6;}
+  .item2 {grid-area: 2 / span 6;}
+  .item3 {grid-area: 3 / span 6;}
+  .item4 {grid-area: 4 / span 6;}
+  .item5 {grid-area: 5 / span 6;}
+}
+
+@media only screen and (min-width: 600px) {
+  .item1 {grid-area: 1 / span 6;}
+  .item2 {grid-area: 2 / span 1;}
+  .item3 {grid-area: 2 / span 4;}
+  .item4 {grid-area: 3 / span 6;}
+  .item5 {grid-area: 4 / span 6;}
+}
+
+@media only screen and (min-width: 768px) {
+  .item1 {grid-area: 1 / span 6;}
+  .item2 {grid-area: 2 / span 1;}
+  .item3 {grid-area: 2 / span 4;}
+  .item4 {grid-area: 2 / span 1;}
+  .item5 {grid-area: 3 / span 6;}
+}
+
+    :root {
+        --bs-success: #38a169; /* Appetizing Green for Customer */
+        --bs-danger: #e74c3c; /* Professional Red for Admin */
+        --bs-body-font-family: 'Poppins', sans-serif;
+    }
+    body {
+        background-color: #f8f9fa;
+        font-family: var(--bs-body-font-family);
+    }
+    #login {
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+    }
+    .portal-card {
+        border: none;
+        border-radius: 1.5rem;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+    }
+    .portal-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
+    }
+    .card-img-top-wrap {
+        height: 250px;
+        overflow: hidden;
+    }
+    .card-img-top-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+    }
+    .portal-card:hover img {
+        transform: scale(1.05);
+    }
+    
+    /* Updated Color Variables */
+    .customer-title { color: var(--bs-success); }
+    .admin-title { color: var(--bs-danger); } /* Changed to Red */
+    
+    .btn-portal-customer {
+        background-color: var(--bs-success);
+        border-color: var(--bs-success);
+        font-weight: 600;
+    }
+    /* Updated Admin Button Styling to Red */
+    .btn-portal-admin {
+        background-color: var(--bs-danger);
+        border-color: var(--bs-danger);
+        font-weight: 600;
+    }

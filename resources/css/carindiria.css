@@ -1,0 +1,151 @@
+/* ================================================
+   NAVIGATION
+   ================================================ */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.nav-link.text-warning-custom {
+    color: #ffffff !important; 
+    background-color: rgba(255, 193, 7, 0.1);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    margin-left: 0.5rem;
+    transition: background-color 0.3s;
+}
+.nav-link.text-warning-custom:hover {
+    background-color: rgb(255, 0, 0);
+}
+
+.nav-pills .nav-link {
+    color: black;            
+    background-color: #f8f9fa;}
+
+.nav-pills .nav-link.active {
+    color: white;             
+    background-color: #198754;
+    border-color: #198754;}
+
+.nav-pills .nav-link:hover:not(.active) {
+    color: black;
+    background-color: #e9ecef; 
+}
+
+/* ================================================
+   GLOBAL STYLES
+   ================================================ */
+body {
+    background-color: #f7f9fb;
+    font-family: 'Inter', sans-serif;
+}
+.section-title {
+    color: #198754; 
+    border-bottom: 3px solid #198754;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+.welcome-header {
+    color: #198754; 
+    font-weight: 700;
+}
+.form-control, .btn {
+    border-radius: 5cm;
+}
+
+/* ================================================
+   CARD & COMPONENT STYLES
+   ================================================ */
+
+.card {
+    border-radius: 1rem; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.406);
+}
+
+/* Food Menu Card Styles */
+.food-card {
+    border-radius: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    overflow: hidden;
+}
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+
+/* Order History Card Styles */
+.order-card {
+    border-radius: 0.75rem; 
+    transition: box-shadow 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+.order-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.order-header {
+    cursor: pointer;
+    padding: 1rem; 
+    transition: background-color 0.2s;
+    border-radius: 1rem 1rem 0 0; 
+}
+.order-header:hover {
+    background-color: #f1f1f1;
+}
+
+.account-card {
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border: none;
+}
+.wallet-status {
+    background-color: #e9f5ee;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid #19875433;
+}
+
+/* ================================================
+MOBILE & DEVICES                                                                                                                                                         <nav class="navbar navbar-expand-lg fixed-top transparent-nav" id="mainNav" style="background: transparent;">
+================================================ */
+
+@media only screen and (max-width: 600px) {
+  .item1 {grid-area: 1 / span 6;}
+  .item2 {grid-area: 2 / span 6;}
+  .item3 {grid-area: 3 / span 6;}
+  .item4 {grid-area: 4 / span 6;}
+  .item5 {grid-area: 5 / span 6;}
+}
+
+@media only screen and (min-width: 600px) {
+  .item1 {grid-area: 1 / span 6;}
+  .item2 {grid-area: 2 / span 1;}
+  .item3 {grid-area: 2 / span 4;}
+  .item4 {grid-area: 3 / span 6;}
+  .item5 {grid-area: 4 / span 6;}
+}
+
+@media only screen and (min-width: 768px) {
+  .item1 {grid-area: 1 / span 6;}
+  .item2 {grid-area: 2 / span 1;}
+  .item3 {grid-area: 2 / span 4;}
+  .item4 {grid-area: 2 / span 1;}
+  .item5 {grid-area: 3 / span 6;}
+}
+
+
+@media (min-width: 992px) {
+    .col-lg-4.order-sticky-column {
+        min-height: 100vh; 
+    }
+}
